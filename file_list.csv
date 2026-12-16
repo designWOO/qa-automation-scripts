@@ -1,0 +1,10 @@
+﻿name,size_bytes,modified
+.gitignore,4921,2026-12-09 09:18
+01_list_files_to_csv.py,592,2026-12-09 10:43
+02_extract_fail_lines.py,453,2026-12-13 16:43
+03_parse_log_regex.py,809,2026-12-13 18:52
+fail_summary.txt,162,2026-12-12 20:10
+file_list.csv,0,2026-12-13 19:04
+practice_log.txt,48,2026-12-12 13:21
+README.md,582,2026-12-13 18:53
+sample_test_log.txt,298,2026-12-12 19:08
