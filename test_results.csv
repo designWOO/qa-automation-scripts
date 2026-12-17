@@ -1,0 +1,10 @@
+test,device,result
+WiFi_Connect,Phone_A,PASS
+LTE_Attach,Phone_A,FAIL
+Bluetooth_Pair,Phone_A,PASS
+WiFi_Connect,Phone_B,PASS
+LTE_Attach,Phone_B,PASS
+Bluetooth_Pair,Phone_B,FAIL
+WiFi_Connect,Phone_C,FAIL
+LTE_Attach,Phone_C,FAIL
+Bluetooth_Pair,Phone_C,PASS
