@@ -1,0 +1,7 @@
+test,device,value_dbm,limit_dbm,result
+TRP_B2,Phone_A,21.4,20.0,PASS
+TRP_B2,Phone_B,19.1,20.0,FAIL
+TRP_B66,Phone_A,20.8,20.0,PASS
+TRP_B66,Phone_B,20.3,20.0,PASS
+TIS_B2,Phone_A,-98.2,-97.0,PASS
+TIS_B2,Phone_B,-95.6,-97.0,FAIL
